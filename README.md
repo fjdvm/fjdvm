@@ -17,7 +17,8 @@
 - Interested in backend and ai engineering
 
 <h3>Fun Fact</h3>
-I’ve spent more time on Stack Overflow and ChatGPT than on social media
+I’ve spent more time on Stack Overflow and ChatGPT than on social media.
+I'm also looking for a remote internship.
 
 
 <!-- <p align="center"> -->
