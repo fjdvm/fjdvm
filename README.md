@@ -1,24 +1,24 @@
-<h1 align="center">
-	Hi!
-	<!-- <img
+<!-- <h1 align="center">
+	Hi! 
+	<img
 		src="https://media.tenor.com/GnQAl7sDut8AAAAi/here-cute.gif"
 		width="40"
-	  /> -->
-	<img
+	  /> 
+	 <img
 		class="transparent"
 		src="https://i.imgur.com/cL37SYw.gif" 
 		width="25"		
 	  />
 	I'm Fitzjaymar Jude de Vera Martin
-</h1>
+ </h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=friedrichnitram&label=Profile%20views&color=0e75b6&style=flat" alt="friedrichnitram" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=friedrichnitram&label=Profile%20views&color=0e75b6&style=flat" alt="friedrichnitram" /> </p> -->
 
-- Interested in backend and ai engineering
+Interested in backend and ai engineering
 
-<h3>Fun Fact</h3>
+<!-- <h3>Fun Fact</h3>
 I’ve spent more time on Stack Overflow and ChatGPT than on social media. </br>
-I'm also looking for a remote internship.
+I'm also looking for a remote internship. -->
 
 
 <!-- <p align="center"> -->
