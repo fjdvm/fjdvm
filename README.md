@@ -14,12 +14,13 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=friedrichnitram&label=Profile%20views&color=0e75b6&style=flat" alt="friedrichnitram" /> </p> -->
 
-Interested in backend and ai engineering
+<!-- Interested in backend and ai engineering -->
 
 <!-- <h3>Fun Fact</h3>
 I’ve spent more time on Stack Overflow and ChatGPT than on social media. </br>
 I'm also looking for a remote internship. -->
 
+I am looking for an internship.
 
 <!-- <p align="center"> -->
   <!-- <img src="https://github-readme-stats.vercel.app/api?username=friedrichnitram&show_icons=true&theme=gruvbox" alt="GitHub Stats" width="450px"> -->
