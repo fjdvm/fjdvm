@@ -20,6 +20,10 @@
 I’ve spent more time on Stack Overflow and ChatGPT than on social media. </br>
 I'm also looking for a remote internship. -->
 
+<p align="center">
+  <img src="assets/cat-banner.png" alt="Cat banner" />
+</p>
+
 I am looking for an internship.
 
 <!-- <p align="center"> -->
