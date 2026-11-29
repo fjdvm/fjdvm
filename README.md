@@ -24,8 +24,6 @@ I'm also looking for a remote internship. -->
   <img src="assets/cat-banner.png" alt="Cat banner" />
 </p>
 
-I am looking for an internship.
-
 <!-- <p align="center"> -->
   <!-- <img src="https://github-readme-stats.vercel.app/api?username=friedrichnitram&show_icons=true&theme=gruvbox" alt="GitHub Stats" width="450px"> -->
   <!-- <img src="https://github-readme-streak-stats.herokuapp.com/?user=friedrichnitram&theme=gruvbox" alt="GitHub Streak" width="350px"> -->
